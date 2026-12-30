@@ -1,6 +1,11 @@
+Version History:
+
+V1 = Original code with 5-digit limit on NORAD entries
+V2 = Support for 5 or 6 digit NORAD entries
+V3 = Enhanced with editable manually entered FAVORITES
+
 
 Satellite Doppler Tracker -> OmniRig (v1.3.0) — User Guide
-
 
 1. Overview
 
@@ -12,6 +17,8 @@ Key Features
 • 5-Digit, Alpha-5 & 6-Digit NORAD Support: Tracks legacy satellites as well as newly cataloged 100000+ objects.
 • Favorites Manager: Save, edit, reorder, and quickly recall your favorite satellites and downlink frequencies.
 • Persistent Settings: Automatically saves your coordinates, radio profile, OmniRig slot, active satellite, and favorites to sat_doppler_config.json in the same folder as the program.
+
+<img width="576" height="637" alt="sattra" src="https://github.com/user-attachments/assets/d62e1924-b150-4c74-911f-a2b08bbdc52f" />
 
 2. Prerequisites & First-Time Setup
 
